@@ -1,6 +1,6 @@
 #include <pebble.h>
-#include <pebble-fctx/fctx.h>
-#include <pebble-fctx/ffont.h>
+#include <@pblkit/pebble-fctx/fctx.h>
+#include <@pblkit/pebble-fctx/ffont.h>
 
 // Every position below is in the mockup's 200x220 space, scaled to the screen.
 #define MOCK_W 200

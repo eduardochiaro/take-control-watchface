@@ -6,8 +6,8 @@ var ADVICE = {
   coat: ['Coat mandated', 'Coat is policy', 'Coat approved', 'Outerwear memo'],
   damp: ['Avoid moisture', 'Mitigate damp', 'Remain dry', 'Umbrella issued'],
   fog: ['Proceed slowly', 'Visibility low', 'Limit velocity', 'Await clarity'],
-  cold: ['Conserve heat', 'Retain heat', 'Add more layers', 'Layers mandated'],
-  hot: ['Hydration due', 'Hydrate now', 'Mandatory water', 'Water approved'],
+  cold: ['Conserve heat', 'Stay warm', 'Add more layers', 'Layers mandated'],
+  hot: ['Seek cover', 'Hydrate now', 'Mandatory water', 'Water approved'],
   night: ['Rest approved', 'Clock out', 'Rest is policy', 'Sleep scheduled'],
   sun: ['Shades approved', 'Eyewear advised', 'Deploy shades', 'Sun authorized'],
   overcast: ['Remain aligned', 'Await directive', 'Stay on task', 'Status nominal']

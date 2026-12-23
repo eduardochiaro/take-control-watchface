@@ -8,7 +8,7 @@ assert.strictEqual(describe(-3.4, 73, true, 'c', 0), '-3° / Snow / Boots mandat
 assert.strictEqual(describe(18, 95, false, 'c', 0), '18° / Storm / Remain indoors');
 assert.strictEqual(describe(10, 45, true, 'c', 0), '10° / Fog / Proceed slowly');
 assert.strictEqual(describe(2, 0, true, 'c', 0), '2° / Clear / Conserve heat');
-assert.strictEqual(describe(32, 3, true, 'c', 0), '32° / Cloudy / Hydration due');
+assert.strictEqual(describe(32, 3, true, 'c', 0), '32° / Cloudy / Seek cover');
 assert.strictEqual(describe(22, 0, true, 'c', 0), '22° / Clear / Shades approved');
 assert.strictEqual(describe(22, 0, false, 'c', 0), '22° / Clear / Rest approved');
 assert.strictEqual(describe(22, 2, true, 'c', 0), '22° / Cloudy / Remain aligned');
